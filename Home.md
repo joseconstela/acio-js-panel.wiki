@@ -1,1 +1,1 @@
-MOVED. See (/acio-js/wiki/Management-panel)[https://github.com/joseconstela/acio-js/wiki/Management-panel]
+MOVED. See [/acio-js/wiki/Management-panel](https://github.com/joseconstela/acio-js/wiki/Management-panel)
